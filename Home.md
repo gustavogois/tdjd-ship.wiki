@@ -30,3 +30,10 @@ We need to know what the current location of the ship is in order to be able to 
 Before we start working on this requirement, let's go through the helper classes that can be used. The Point class holds the x and y coordinates. Similarly, we have the Direction enum class with enum values. Finally, there is the Location class that requires both of those classes to be passed as constructor arguments.
 
 Knowing this, it should be fairly easy to write a test for this first requirement.
+
+### Req2 – forward and backward moves
+Now that we know where our ship is, let's try to move it. To begin with, we should be able to go both forwards and backwards.
+
+*Implement commands that move the ship forwards and backwards (f and b).*
+
+The Location helper class already has the forward and backward methods that implement this functionality.
