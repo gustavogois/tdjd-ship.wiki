@@ -18,3 +18,15 @@ Imagine that a colleague of yours started working on this project. He's a good p
 On top of the helper classes, you'll find the Ship (implementation) and ShipSpec (specifications/tests) classes. We'll spend most of our time in those two classes.
 
 Since we already learned that tests are not only used as a way to validate the code, but also as executable documentation, from this moment on, we'll use the phrase specification or spec instead of test.
+
+## Requirements / Branches
+
+### Requirement 01 - Location – starting point and orientation
+
+We need to know what the current location of the ship is in order to be able to move it. Moreover, we should also know which direction it is facing: north, south, east, or west. Therefore, the first requirement is the following:
+
+*You are given the initial starting point (x, y) of a ship and the direction (N, S, E, or W) it is facing.*
+
+Before we start working on this requirement, let's go through the helper classes that can be used. The Point class holds the x and y coordinates. Similarly, we have the Direction enum class with enum values. Finally, there is the Location class that requires both of those classes to be passed as constructor arguments.
+
+Knowing this, it should be fairly easy to write a test for this first requirement.
