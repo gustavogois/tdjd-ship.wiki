@@ -54,3 +54,9 @@ Starting from this requirement, you'll have to trust the code you wrote by yours
 Now that we have individual commands (forwards, backwards, left, and right) implemented, it's time to tie it all together. We should create a method that will allow us to pass any number of commands as a single string. Each command should be a character with f meaning forwards, b being backwards, l for turning left, and r for turning right.
 
 *The ship can receive a string with commands (lrfb, which are equivalent to left, right, forwards, and backwards).*
+
+### Req 5 wrap – representing spheric maps
+
+Earth is a sphere, as is any other planet. When Earth is presented as a map, reaching one edge wraps us to another; for example, when we move east and reach the furthest point in the Pacific Ocean, we are wrapped to the west side of the map and we continue moving towards America. Furthermore, to make the movement easier, we can define the map as a grid. That grid should have length and height expressed as an x-axis and y-axis. That grid should have maximum length (x) and height (y).
+
+*Implement wrapping from one edge of the grid to another.*
